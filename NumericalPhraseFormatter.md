@@ -64,7 +64,7 @@ Zażądano 0 rubli
 
 Note that different languages use different numbers of gramatical number forms and inflection rules depends of language.  
 * For English you should specify singular and plural forms of the inflected phrase in that exact order, for example `{0:NP;en;cow;cows}`.  
-* For Polish you should specify forms of a phrase inflected for number and splited by semicolon. Specify inflections of the phrase required to be compatible with numbers 1, 2, 5 and ½ in that exact order, for example `{0:NP;pl;litr;litry;litrów;litra}`.  
+* For Polish you should specify 4 forms of a phrase inflected for number and splited by semicolon. Specify inflections of the phrase required to be compatible with numbers 1, 2, 5 and ½ in that exact order, for example `{0:NP;pl;litr;litry;litrów;litra}`.  
 * For Russian you should specify 3 forms of the phrase inflected for number and splited by semicolon. Specify inflections of the phrase required to be compatible with numbers 1, 2 and 5 in that exact order, for example `{0:NP;ru;рубль;рубля;рублей}`.  
 
 You can continue to use predefined set of format strings with NumericalPhraseFormatter. 
